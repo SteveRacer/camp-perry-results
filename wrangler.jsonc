@@ -1,0 +1,6 @@
+{
+  // Cloudflare Worker settings: serve the static files in ./public
+  "name": "camp-perry-results",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" }
+}
